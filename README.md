@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Đặng Việt Anh
+- Mã học viên: 2A202603685
+- Lớp: Track 1
+- Bài đã chọn: D · Sổ Sạch, trợ lý AI đọc hoá đơn đầu vào cho văn phòng kế toán dịch vụ
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1, ngày tới 100 hoá đơn đầu tiên, trung vị 23 ngày, VÀNG (số giả định).
+- Luật chạy đầu tiên: Luật 1, vì tỷ lệ hoá đơn qua Sổ Sạch (L2) chỉ 82,5% và 82,1% trong 2 tuần, dưới ngưỡng đỏ 90%.
+- Tôi sẽ KHÔNG: hạ phí vượt hạn mức xuống dưới giá sàn 2.113đ để mua thêm lượng hoá đơn.
