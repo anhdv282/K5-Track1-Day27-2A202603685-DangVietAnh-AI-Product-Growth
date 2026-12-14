@@ -11,7 +11,7 @@ Mọi số ở cột "Hiện" là **Giả định** cho tháng đầu (bài D, 6
 
 | Tầng | id | Chỉ số | Hiện | Xanh / Vàng / Đỏ | Nguồn | Báo trước cho | Màu |
 |---|---|---|---|---|---|---|---|
-| BÁO SỚM | L1 | Ngày tới 100 hoá đơn đầu | Giả định: 9, 14, 19, 27, 33, chưa đạt (41); trung vị (19+27)÷2 = 23 ngày | ≤15 / 16–30 / >30 | TỰ TÍNH | L2, G2 | VÀNG |
+| BÁO SỚM | L1 | Ngày tới 100 hoá đơn đầu | Giả định: 9, 14, 19, 27, 33, chưa đạt (41); trung vị (19+27)÷2 = 23 ngày | ≤15 / 16–30 / >30 | TỰ TÍNH (đối chiếu NGÀNH 14/12/2026) | L2, G2 | VÀNG |
 | BÁO SỚM | L2 | Tỷ lệ hoá đơn qua Sổ Sạch | Giả định: tuần 3 1.980÷2.400 = 82,5%; tuần 4 1.970÷2.400 ≈ 82,1% | ≥95% / 90–<95% / <90% | TỰ TÍNH | G3, G2 | ĐỎ |
 | VẬN HÀNH | O1 | Chi phí AI mỗi hoá đơn | Giả định: 262đ | ≤305đ / 306–409đ / >409đ | TỰ TÍNH | G1 | XANH |
 | VẬN HÀNH | O2 | Tỷ lệ cần người kiểm tra | Giả định: 2.327÷8.620 ≈ 27% | ≤24% / >24–32% / >32% | TỰ TÍNH | G1 | VÀNG |

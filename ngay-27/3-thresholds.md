@@ -2,11 +2,11 @@
 
 **Số đầu vào (Day 24, `CS9_Workshop.xlsx`, "Đề bài 1 · SổSạch", đều là giả định):** gói 1.990.000đ/tháng gồm 1.000 hoá đơn; vượt hạn mức 2.200đ; khách thường 70% (800 hoá đơn/tháng), khách lớn 30% (4.000); chi phí phục vụ 704đ/hoá đơn = gọi AI 254 + người kiểm tra 250 + hạ tầng và khác 200; doanh thu bình quân 3.970.000đ; biên gộp 68,8%; CAC 9.000.000đ (xấu 13.500.000đ); rời bỏ 3%/tháng; biên gộp mục tiêu ≥ 60%; doanh thu bình quân hoà vốn NPV 24 tháng 3.713.926đ; biên gộp hoà vốn 62,3%.
 
-Chưa có ngưỡng NGÀNH: benchmark nằm trong deck Day 27, repo không chép lại, nên không ghi số ngành.
+Ngưỡng NGÀNH: deck Day 27, slide "Bộ chỉ số B2B", cho thời gian tới kết quả đo được là xanh < 30, vàng 30–60, đỏ > 60 ngày (kiểm tra 14/12/2026). L1 siết chặt hơn mốc này (xanh ≤ 15, đỏ > 30) vì đợt thử chỉ dài 90 ngày; mốc ngành dùng để đối chiếu, không dùng để tô màu.
 
 | id | Chỉ số | Xanh | Vàng | Đỏ | Nguồn | Lý do (một câu) |
 |---|---|---|---|---|---|---|
-| L1 | Ngày tới 100 hoá đơn đầu tiên | ≤ 15 ngày | 16–30 ngày | > 30 ngày | TỰ TÍNH: xem phép tính L1 | Quá 30 ngày thì đợt thử 3 tháng không còn đủ 2 kỳ kế toán dùng thật để quyết định |
+| L1 | Ngày tới 100 hoá đơn đầu tiên | ≤ 15 ngày | 16–30 ngày | > 30 ngày | TỰ TÍNH: xem phép tính L1; đối chiếu NGÀNH: deck Day 27 bộ chỉ số B2B · kiểm tra 14/12/2026 | Quá 30 ngày thì đợt thử 3 tháng không còn đủ 2 kỳ kế toán dùng thật để quyết định |
 | L2 | Tỷ lệ hoá đơn đi qua Sổ Sạch | ≥ 95% | 90 – dưới 95% | < 90% | TỰ TÍNH: xem phép tính L2 | Dưới 90% thì doanh thu bình quân rơi xuống dưới mức hoà vốn |
 | O1 | Chi phí AI gọi mô hình mỗi hoá đơn | ≤ 305đ | 306–409đ | > 409đ | TỰ TÍNH: xem phép tính O1 | Trên 409đ thì văn phòng lớn không còn đạt biên gộp 60% |
 | O2 | Tỷ lệ hoá đơn cần người kiểm tra | ≤ 24% | trên 24 – 32% | > 32% | TỰ TÍNH: xem phép tính O2 | Trên 32% thì tiền người kiểm tra đẩy biên gộp văn phòng lớn xuống dưới 60% |
