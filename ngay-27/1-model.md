@@ -1,31 +1,27 @@
 # Trạm 1 · Chốt mô hình và lấy bộ chỉ số
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
+Sản phẩm: **Sổ Sạch** (bài D, lấy từ Day 24, "Đề bài 1"; mọi số là giả định, không có dữ liệu khách thật).
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: văn phòng kế toán dịch vụ, trả gói tháng 1.990.000đ cộng phí vượt hạn mức 2.200đ mỗi hoá đơn.
+- Ai dùng: kế toán viên của chính văn phòng đó, dùng hằng ngày để nhập hoá đơn đầu vào; người ký tiền là chủ văn phòng.
+- Chạm người dùng cuối: Không có trung gian, bán trực tiếp (chia đối tác 0%), Sổ Sạch chạm kế toán viên qua màn hình kiểm tra hoá đơn và kết nối phần mềm kế toán.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2B
+- Câu chốt: Chúng tôi là B2B vì tiền đến từ văn phòng kế toán dịch vụ, người dùng là kế toán viên trong chính văn phòng đó, và chúng tôi bán thẳng, không có đối tác đứng giữa.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
-
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Thời gian tới giá trị đầu tiên | Chưa đo được, làm được trong 2 tuần | Cần ngày ký (hợp đồng) và sự kiện "hoá đơn đã nhập vào phần mềm kế toán" |
+| Mức dùng thật so với khối lượng đã khai | Chưa đo được, làm được trong 2 tuần | Cần đếm hoá đơn nhập mỗi tuần và hỏi khối lượng hằng tháng lúc ký |
+| Chi phí AI mỗi hoá đơn | Đo được hôm nay | Day 24, sheet 1 (254đ, giá trị kế hoạch); khi chạy lấy từ hoá đơn nhà cung cấp mô hình |
+| Tỷ lệ cần người kiểm tra | Chưa đo được, làm được trong 2 tuần | Cần gắn cờ trên mỗi hoá đơn được chuyển cho kế toán viên |
+| Tỷ lệ phải sửa sau khi nhập | Chưa biết cách đo | Khách sửa thẳng trong phần mềm kế toán, chưa biết phần mềm có trả lại lịch sử sửa không |
+| Biên lợi nhuận gộp | Đo được hôm nay | Day 24, sheet 4 (68,8%, giá trị kế hoạch); khi chạy lấy từ sổ thu chi |
+| Tỷ lệ văn phòng rời bỏ | Chưa đo được, làm được trong 2 tuần | Gắn trạng thái gia hạn trong bảng khách; cần ít nhất 3 tháng mới có số |
+| Doanh thu bình quân mỗi văn phòng | Đo được hôm nay | Day 24, sheet 2 (3.970.000đ, giá trị kế hoạch); khi chạy lấy từ hoá đơn thu phí |
